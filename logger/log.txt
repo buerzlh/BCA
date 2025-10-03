@@ -1,0 +1,309 @@
+Processing fgvc dataset.
+
+Running dataset configurations:
+{'thr1': 0.1, 'init_count1': 55000, 'thr2': 0.1, 'init_count2': 10} 
+
+False
+RN50
+---- test accuracy: 0.00. ----
+
+---- test accuracy: 20.58. ----
+
+---- test accuracy: 20.44. ----
+
+---- test accuracy: 20.29. ----
+
+---- test accuracy: 19.89. ----
+
+
+
+
+Processing caltech101 dataset.
+
+Running dataset configurations:
+{'thr1': 0.2, 'init_count1': 10000, 'thr2': 0.35, 'init_count2': 45} 
+
+False
+RN50
+Reading split from /home/lihua_zhou/dataset/caltech-101/split_zhou_Caltech101.json
+---- test accuracy: 100.00. ----
+
+---- test accuracy: 88.51. ----
+
+---- test accuracy: 89.11. ----
+
+---- test accuracy: 89.33. ----
+
+
+
+
+Processing stanford_cars dataset.
+
+Running dataset configurations:
+{'thr1': 0.15, 'init_count1': 30000, 'thr2': 0.1, 'init_count2': 20} 
+
+False
+RN50
+Reading split from /home/lihua_zhou/dataset/stanford_cars/split_zhou_StanfordCars.json
+---- test accuracy: 0.00. ----
+
+---- test accuracy: 56.84. ----
+
+---- test accuracy: 56.97. ----
+
+---- test accuracy: 57.61. ----
+
+---- test accuracy: 57.66. ----
+
+---- test accuracy: 58.11. ----
+
+---- test accuracy: 58.34. ----
+
+---- test accuracy: 58.22. ----
+
+---- test accuracy: 58.22. ----
+
+---- test accuracy: 58.13. ----
+
+
+
+
+Processing dtd dataset.
+
+Running dataset configurations:
+{'thr1': 0.05, 'init_count1': 45000, 'thr2': 0.3, 'init_count2': 85} 
+
+False
+RN50
+Reading split from /home/lihua_zhou/dataset/dtd/split_zhou_DescribableTextures.json
+---- test accuracy: 0.00. ----
+
+---- test accuracy: 48.15. ----
+
+---- test accuracy: 48.58. ----
+
+
+
+
+Processing eurosat dataset.
+
+Running dataset configurations:
+{'thr1': 0.3, 'init_count1': 40000, 'thr2': 0.65, 'init_count2': 95} 
+
+False
+RN50
+Reading split from /home/lihua_zhou/dataset/eurosat/split_zhou_EuroSAT.json
+---- test accuracy: 0.00. ----
+
+---- test accuracy: 40.06. ----
+
+---- test accuracy: 38.63. ----
+
+---- test accuracy: 38.52. ----
+
+---- test accuracy: 38.62. ----
+
+---- test accuracy: 38.21. ----
+
+---- test accuracy: 38.09. ----
+
+---- test accuracy: 37.17. ----
+
+---- test accuracy: 36.58. ----
+
+---- test accuracy: 36.51. ----
+
+
+
+
+Processing oxford_flowers dataset.
+
+Running dataset configurations:
+{'thr1': 0.3, 'init_count1': 15000, 'thr2': 0.6, 'init_count2': 5} 
+
+False
+RN50
+Reading split from /home/lihua_zhou/dataset/oxford_flowers/split_zhou_OxfordFlowers.json
+---- test accuracy: 100.00. ----
+
+---- test accuracy: 65.83. ----
+
+---- test accuracy: 65.02. ----
+
+---- test accuracy: 66.02. ----
+
+
+
+
+Processing food101 dataset.
+
+Running dataset configurations:
+{'thr1': 0.45, 'init_count1': 50000, 'thr2': 0.25, 'init_count2': 95} 
+
+False
+RN50
+Reading split from /home/lihua_zhou/dataset/food-101/split_zhou_Food101.json
+---- test accuracy: 100.00. ----
+
+---- test accuracy: 76.22. ----
+
+---- test accuracy: 75.96. ----
+
+---- test accuracy: 76.41. ----
+
+---- test accuracy: 77.03. ----
+
+---- test accuracy: 76.78. ----
+
+---- test accuracy: 76.59. ----
+
+---- test accuracy: 76.96. ----
+
+---- test accuracy: 77.09. ----
+
+---- test accuracy: 77.05. ----
+
+---- test accuracy: 77.17. ----
+
+---- test accuracy: 77.17. ----
+
+---- test accuracy: 77.21. ----
+
+---- test accuracy: 77.34. ----
+
+---- test accuracy: 77.27. ----
+
+---- test accuracy: 77.30. ----
+
+---- test accuracy: 77.36. ----
+
+---- test accuracy: 77.24. ----
+
+---- test accuracy: 77.20. ----
+
+---- test accuracy: 77.24. ----
+
+---- test accuracy: 77.26. ----
+
+---- test accuracy: 77.24. ----
+
+---- test accuracy: 77.21. ----
+
+---- test accuracy: 77.21. ----
+
+---- test accuracy: 77.23. ----
+
+---- test accuracy: 77.26. ----
+
+---- test accuracy: 77.22. ----
+
+---- test accuracy: 77.25. ----
+
+---- test accuracy: 77.28. ----
+
+---- test accuracy: 77.24. ----
+
+---- test accuracy: 77.21. ----
+
+---- test accuracy: 77.19. ----
+
+
+
+
+Processing oxford_pets dataset.
+
+Running dataset configurations:
+{'thr1': 0.35, 'init_count1': 20000, 'thr2': 0.6, 'init_count2': 5} 
+
+False
+RN50
+Reading split from /home/lihua_zhou/dataset/oxford_pets/split_zhou_OxfordPets.json
+---- test accuracy: 100.00. ----
+
+---- test accuracy: 84.62. ----
+
+---- test accuracy: 84.81. ----
+
+---- test accuracy: 85.04. ----
+
+---- test accuracy: 84.79. ----
+
+
+
+
+Processing sun397 dataset.
+
+Running dataset configurations:
+{'thr1': 0.4, 'init_count1': 70000, 'thr2': 0.1, 'init_count2': 40} 
+
+False
+RN50
+Reading split from /home/lihua_zhou/dataset/sun397/split_zhou_SUN397.json
+---- test accuracy: 100.00. ----
+
+---- test accuracy: 63.14. ----
+
+---- test accuracy: 63.22. ----
+
+---- test accuracy: 62.58. ----
+
+---- test accuracy: 62.93. ----
+
+---- test accuracy: 63.37. ----
+
+---- test accuracy: 63.29. ----
+
+---- test accuracy: 63.52. ----
+
+---- test accuracy: 63.70. ----
+
+---- test accuracy: 63.59. ----
+
+---- test accuracy: 63.43. ----
+
+---- test accuracy: 63.47. ----
+
+---- test accuracy: 63.51. ----
+
+---- test accuracy: 63.36. ----
+
+---- test accuracy: 63.30. ----
+
+---- test accuracy: 63.28. ----
+
+---- test accuracy: 63.14. ----
+
+---- test accuracy: 63.23. ----
+
+---- test accuracy: 63.30. ----
+
+---- test accuracy: 63.27. ----
+
+---- test accuracy: 63.34. ----
+
+
+
+
+Processing ucf101 dataset.
+
+Running dataset configurations:
+{'thr1': 0.35, 'init_count1': 50000, 'thr2': 0.35, 'init_count2': 10} 
+
+False
+RN50
+Reading split from /home/lihua_zhou/dataset/ucf101/split_zhou_UCF101.json
+---- test accuracy: 100.00. ----
+
+---- test accuracy: 60.34. ----
+
+---- test accuracy: 60.67. ----
+
+---- test accuracy: 60.61. ----
+
+---- test accuracy: 60.06. ----
+
+
+
+
+['fgvc: 19.89.', 'caltech101: 89.33.', 'stanford_cars: 58.13.', 'dtd: 48.58.', 'eurosat: 36.51.', 'oxford_flowers: 66.02.', 'food101: 77.19.', 'oxford_pets: 84.79.', 'sun397: 63.34.', 'ucf101: 60.06.']
+60.382728475046505
