@@ -10,7 +10,7 @@ This repository contains the official code for the CVPR 2025 paper:
 > Lihua Zhou, Mao Ye, Shuaifeng Li, Nianxin Li, Xiatian Zhu, Lei Deng, Hongbin Liu, Zhen Lei  
 > [CVPR 2025 Paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_Bayesian_Test-Time_Adaptation_for_Vision-Language_Models_CVPR_2025_paper.pdf)
 
-An extended version of this work, titled **"Bayesian Test-time Adaptation for Object Recognition and Detection with Vision-language Models"**, has been uploaded to [arxiv](https://openaccess.thecvf.com/content/CVPR2025/papers/Zhou_Bayesian_Test-Time_Adaptation_for_Vision-Language_Models_CVPR_2025_paper.pdf) and the code will be publicly available at [GitHub](https://github.com/buerzlh/Bayesian-Class-Adaptation-plus ).
+An extended version of this work, titled **"Bayesian Test-time Adaptation for Object Recognition and Detection with Vision-language Models"**, has been uploaded to [arxiv](https://arxiv.org/abs/2510.02750) and the code will be publicly available at [GitHub](https://github.com/buerzlh/Bayesian-Class-Adaptation-plus ).
 
 
 ## 📌 Overview
@@ -18,9 +18,11 @@ An extended version of this work, titled **"Bayesian Test-time Adaptation for Ob
 Test-time adaptation (TTA) aims to adapt pre-trained vision-language models (e.g., CLIP) to new, potentially out-of-distribution test data without requiring labeled data or backpropagation. Existing TTA methods typically focus on adapting class embeddings — effectively updating the **likelihood** — while keeping the **prior** fixed, which limits their ability to handle significant distribution shifts.
 
 In this work, we reframe TTA as a **Bayesian inference problem**, where prediction is based on the posterior:
+
 $$
 P(Y|x) = \sum_m P(\mu_m|x) \cdot P(Y|\mu_m)
 $$
+
 Here, $P(\mu_m|x)$ is the **likelihood** (similarity between image and class embedding), and $P(Y|\mu_m)$ is the **class prior** — often ignored in prior works.
 
 We propose **Bayesian Class Adaptation (BCA)**, a novel and efficient framework that:
@@ -74,9 +76,12 @@ If you find this work useful in your research, please cite our paper:
 
 ```bibtex
 @inproceedings{zhou2025bayesian,
-  title={Bayesian Test-Time Adaptation for Vision-Language Models},
+  title={Bayesian test-time adaptation for vision-language models},
   author={Zhou, Lihua and Ye, Mao and Li, Shuaifeng and Li, Nianxin and Zhu, Xiatian and Deng, Lei and Liu, Hongbin and Lei, Zhen},
-  booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  booktitle={Proceedings of the Computer Vision and Pattern Recognition Conference},
+  pages={29999--30009},
   year={2025}
 }
+
+
 ```
