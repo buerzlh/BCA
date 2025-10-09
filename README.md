@@ -83,5 +83,11 @@ If you find this work useful in your research, please cite our paper:
   year={2025}
 }
 
+@article{zhou2025bayesian,
+  title={Bayesian Test-time Adaptation for Object Recognition and Detection with Vision-language Models},
+  author={Zhou, Lihua and Ye, Mao and Li, Shuaifeng and Li, Nianxin and Wu, Jinlin and Zhu, Xiatian and Deng, Lei and Liu, Hongbin and Luo, Jiebo and Lei, Zhen},
+  journal={arXiv preprint arXiv:2510.02750},
+  year={2025}
+}
 
 ```
