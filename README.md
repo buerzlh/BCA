@@ -75,7 +75,7 @@ This work would not have been possible without their contributions.
 If you find this work useful in your research, please cite our paper:
 
 ```bibtex
-@inproceedings{zhou2025bayesian,
+@inproceedings{zhou2025bayesiancvpr,
   title={Bayesian test-time adaptation for vision-language models},
   author={Zhou, Lihua and Ye, Mao and Li, Shuaifeng and Li, Nianxin and Zhu, Xiatian and Deng, Lei and Liu, Hongbin and Lei, Zhen},
   booktitle={Proceedings of the Computer Vision and Pattern Recognition Conference},
